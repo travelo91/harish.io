@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Harish Jaiswal | Product & Analytics Professional</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #1a73e8;
+      --dark: #1f2937;
+      --gray: #6b7280;
+      --light: #f9fafb;
+      --border: #e5e7eb;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #ffffff;
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: var(--primary);
+    }
+
+    section {
+      padding: 70px 10%;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 24px;
+    }
+
+    p {
+      color: var(--gray);
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      background: linear-gradient(135deg, #f8fafc, #ffffff);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 600px;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .hero-text h3 {
+      color: var(--primary);
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .hero-buttons a {
+      display: inline-block;
+      margin-right: 15px;
+      margin-top: 20px;
+      padding: 12px 22px;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      border: 1px solid var(--border);
+      color: var(--dark);
+    }
+
+    .hero img {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #ffffff;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    /* ---------- CARDS ---------- */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 25px;
+    }
+
+    .card h4 {
+      margin-bottom: 10px;
+    }
+
+    /* ---------- TAGS ---------- */
+    .tags span {
+      display: inline-block;
+      background: var(--light);
+      padding: 6px 12px;
+      margin: 6px 6px 0 0;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+
+    /* ---------- EXPERIENCE ---------- */
+    .experience-item {
+      margin-bottom: 30px;
+    }
+
+    .experience-item h4 {
+      font-size: 20px;
+    }
+
+    .experience-item span {
+      font-size: 14px;
+      color: var(--gray);
+    }
+
+    ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+      color: var(--gray);
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background: #f9fafb;
+      padding: 40px 10%;
+      text-align: center;
+      border-top: 1px solid var(--border);
+    }
+
+    footer p {
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-text h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Harish Jaiswal</h1>
+      <h3>Senior Business Analyst | Product & Analytics | AdsTech Platforms</h3>
+      <p>
+        Driving product discovery, experimentation, and data‑driven platforms across
+        Ads, Analytics, and AI‑powered ecosystems.
+      </p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn-primary">View Delivered Products</a>
+        <a href="resume.pdf" class="btn-secondary" target="_blank">Download Resume</a>
+        <a href="https://www.linkedin.com/in/harish-jaiswal/" class="btn-secondary" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+    <img src="profile.jpg" alt="Profile Picture">
+  </section>
+
+  <!-- ABOUT -->
+  <section>
+    <h2>About Me</h2>
+    <p>
+      Senior Business Analyst with 4+ years of experience in Ads & Analytics platforms within
+      the Google ecosystem, including 15 months of onsite experience in the Philippines.
+      Proven track record of driving product discovery, experimentation, and data‑driven
+      decision‑making across cross‑functional, cross‑geography teams.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section>
+    <h2>Core Expertise</h2>
+    <div class="grid">
+      <div class="card">
+        <h4>Product & Discovery</h4>
+        <p>Product discovery, PRDs / BRDs, Agile & Scrum, A/B experimentation, competitive analysis</p>
+      </div>
+      <div class="card">
+        <h4>Data & Technology</h4>
+        <p>SQL, data analytics, visualization, Generative AI‑driven analytics, Google Ads ecosystem</p>
+      </div>
+      <div class="card">
+        <h4>Tools & Collaboration</h4>
+        <p>JIRA, Confluence, stakeholder management, cross‑functional delivery</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section>
+    <h2>Professional Experience</h2>
+
+    <div class="experience-item">
+      <h4>Senior Business Analyst — Cognizant</h4>
+      <span>May 2022 – Present | Gurugram, India</span>
+      <ul>
+        <li>Partnered with global product, engineering, and analytics teams across India and the Philippines.</li>
+        <li>Improved workflow efficiency by <strong>10%</strong> through automation and analytics.</li>
+        <li>Reduced requirement ambiguity by <strong>20%</strong> using structured PRDs and JIRA workflows.</li>
+        <li>Increased feature adoption by <strong>18%</strong> via A/B testing and experimentation.</li>
+        <li>Boosted user adoption by <strong>22%</strong> through data‑driven enhancements.</li>
+      </ul>
+    </div>
+
+    <div class="experience-item">
+      <h4>Business Analyst — Flipkart</h4>
+      <span>May 2018 – March 2022 | Gurugram, India</span>
+      <ul>
+        <li>Supported large‑scale e‑commerce and platform initiatives.</li>
+        <li>Worked closely with product, analytics, and business stakeholders.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <h2>Delivered Products</h2>
+
+    <div class="card">
+      <h4>Partner Enablement Marketplace</h4>
+      <p><strong>Domain:</strong> AdsTech / AI Platforms</p>
+      <p><strong>Role:</strong> Senior Business Analyst (Product‑aligned)</p>
+      <p>
+        Unified AI‑driven marketplace consolidating 70+ fragmented Google Ads Partner programs
+        into a single high‑efficiency ecosystem for partners, advertisers, and leadership.
+      </p>
+      <p>
+        <a href="https://partnerenablementmarketplace.google/platform-landing" target="_blank">
+          View Product →
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section>
+    <h2>Education</h2>
+    <div class="card">
+      <p><strong>MBA – Artificial Intelligence & Product Innovations</strong><br>
+      IIM Bangalore | 2015 – 2016 (First Division)</p>
+      <br>
+      <p><strong>B.Tech – Computer Science & Engineering</strong><br>
+      Amity University, Noida | 2010 – 2014 (First Division)</p>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section>
+    <h2>Certifications</h2>
+    <div class="tags">
+      <span>Google Cloud Practitioner (2023)</span>
+      <span>AWS Certified (2023)</span>
+      <span>SAFe® 5.1 Practitioner (2022)</span>
+      <span>Advanced Google Analytics (2021)</span>
+    </div>
+  </section>
+
+  <!-- DOMAINS -->
+  <section>
+    <h2>Domain Experience</h2>
+    <div class="tags">
+      <span>Ads & Marketing Technology</span>
+      <span>Analytics Platforms</span>
+      <span>Video Streaming Platforms</span>
+      <span>Learning Management Systems (LMS)</span>
+      <span>AI & Platform Products</span>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><strong>Let’s build impactful products together.</strong></p>
+    <p>
+      <a href="https://www.linkedin.com/in/harish-jaiswal/" target="_blank">LinkedIn</a> ·
+      <a href="resume.pdf" target="_blank">Resume</a>
+    </p>
+    <p>© 2026 Harish Jaiswal</p>
+  </footer>
+
+</body>
+</html>
+``
